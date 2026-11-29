@@ -3,11 +3,11 @@
     "repository": "https://github.com/cursor/plugins.git",
     "ref": "main",
     "path": "pstack",
-    "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
-    "tree": "1186430edb1d16e41d644aaf155a92a09efe06ff"
+    "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+    "tree": "e7c3c1d3bd62fd84ffa7ffdbe91fa0f4983425ac"
   },
-  "input_sha256": "7718f3b05dc81f40fc1b1881f3437dbd311221e2474f049a5c46b16b5d606a70",
+  "input_sha256": "d96e37e705910a2ba137c165d8887d944bdc2e12221206e27a138613a0334272",
   "harness": "codex",
-  "skills": 58,
-  "version": "0.1.11"
+  "skills": 59,
+  "version": "0.1.12"
 }
