@@ -32,6 +32,10 @@ For `reflect`, translate `.cursor/skills/<skill>/` and `~/.cursor/skills/<skill>
 
 Before presenting a copy destination, resolve `../../PORT.md` and other bundled references against the installed package. Plan a self-contained copy of required support files or valid references to their stable installed locations; preserve the adapter and model-override precedence, and avoid collisions with existing skills or resources. Include those reference/support changes in the approval. Validate references and native invocation metadata on the copy. If a safe discoverable copy cannot be made, stop and explain the limitation rather than write into another application's directory or leave broken links.
 
+## Prose audits
+
+For `no-prose` audits, discover the active harness's project rules and skill directories rather than treating `.cursor/rules/**` and `.cursor/skills/**` as an exhaustive inventory; include Cursor paths when they actually exist in scope. An audit of a consuming repository does not authorize editing installed plugins, managed caches, or user-global configuration. Preserve upstream's enforcement-before-deletion and blinded-ablation requirements, operational and security guardrails, and the caller's scope. Use harness-owned transcripts for contamination checks; unavailable transcript evidence must be disclosed, not invented or replaced by unrelated private chats.
+
 ## Cursor integrations
 
 - `~/.cursor/rules/pstack-models.mdc` means `~/.config/pstack/models.md` here. This file is loaded by pstack, not installed as a global always-applied harness rule. Setup changes only that model file after the user chooses the proposed changes.

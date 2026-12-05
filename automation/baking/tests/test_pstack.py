@@ -171,6 +171,19 @@ class PortTests(unittest.TestCase):
             self.assertEqual(actual, self.port.ADAPTER.lstrip("\n") + body)
         self.port.validate(self.root)
 
+    def test_no_prose_audit_scope_is_native_and_does_not_authorize_cache_edits(self):
+        adapter = (SCRIPT.parents[1] / "port/PORT.md").read_text()
+        for rule in ("For `no-prose` audits", "active harness's project rules and skill directories",
+                     "include Cursor paths when they actually exist in scope",
+                     "does not authorize editing installed plugins, managed caches, or user-global configuration",
+                     "Preserve upstream's enforcement-before-deletion and blinded-ablation requirements"):
+            self.assertIn(rule, adapter)
+        self.write(self.root / BAKING / "port/PORT.md", adapter)
+        self.port.bake(self.root)
+        for harness in self.port.HARNESSES:
+            self.assertEqual((self.root / harness / "PORT.md").read_text(), adapter)
+        self.port.validate(self.root)
+
     def test_reflection_copy_policy_is_bundled_for_both_native_harnesses(self):
         adapter = (SCRIPT.parents[1] / "port/PORT.md").read_text()
         self.assertIn("## Reflection copies", adapter)
